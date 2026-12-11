@@ -96,6 +96,15 @@ test split, recall@10 at the 256-token setting this package uses: 0.903 (22M) / 
 the untuned base models of the same architecture (512-token setting: 0.918 / 0.953 vs 0.736 / 0.807); CPU single-query p50 1.3 ms / 8.3 ms. This is an
 in-domain subsample, not an independent benchmark. SkillRet models are English-only.
 
+Independent check (public skill corpora, 530 skills after removing documents that overlap the SkillRet data;
+LLM-generated requests with code-filtered labels, **no human verification**, 128 test requests): Recall@5 is
+84.8% for SkillRet-Edge-22M (95% CI 77.5-90.7), 74.5% for its untuned base arctic-embed-xs, 80.9% for arctic-embed-m,
+79.9% for Qwen3-Embedding-0.6B and 69.1% for BM25. The intervals for 22M, arctic-embed-m and Qwen3-Embedding overlap, so
+this does not show it is better than those two. It also does **not** generalise to general tool retrieval: on a
+1,000-query ToolRet subsample 22M scores 36.4% Recall@5 vs 37.6% for BM25 and 47.6% for Qwen3-Embedding-0.6B (hybrid
+search narrows the gap but does not close it). No system reached our targets (Recall@5 90%); agent task success was not
+measured. Use it for SKILL.md-style skill catalogues, and measure on your own catalogue before relying on it.
+
 ## Security model (short version; see [SECURITY.md](SECURITY.md))
 
 - Skill files and MCP tool descriptions are **untrusted data**. They are read as text only:

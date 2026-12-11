@@ -1,0 +1,7 @@
+tests/
+build/
+**/__pycache__/
+**/*.egg-info/
+*.db
+*.db-wal
+*.db-shm

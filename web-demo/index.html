@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<!-- Thaki Skill Discovery — browser demo. Static files, no build step, no server code.
+     Serve this folder over HTTP (ES modules do not load from file://):  python -m http.server 8000
+     Privacy: the skills you paste and the queries you type are embedded locally (WebAssembly) and never leave the
+     page. The Content-Security-Policy below limits network access to the model host (Hugging Face) and the
+     pinned library CDN (jsDelivr); there is no form submission, analytics, or server endpoint. See README.md. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval' 'sha256-U8tG2VxbwjYFjHmyQPx+vB3yGl22BWJufHb8h8x69a4='; worker-src 'self' blob: https://cdn.jsdelivr.net; connect-src 'self' https://huggingface.co https://*.hf.co https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Thaki Skill Discovery — local-first tool search in your browser</title>
+<link rel="stylesheet" href="style.css">
+<!-- The import map below is inline, so its sha256 is listed in script-src above; editing it means recomputing
+     that hash (verify/browser_smoke.py fails with a CSP error otherwise).
+     Transformers.js, version-pinned, Subresource Integrity on the one script file we load.
+     integrity = sha384 of dist/transformers.min.js in the npm tarball @huggingface/transformers@4.3.2. -->
+<script type="importmap">
+{
+  "imports": { "@huggingface/transformers": "https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.2/dist/transformers.min.js" },
+  "integrity": { "https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.2/dist/transformers.min.js": "sha384-xFDNfwR3J/vPYzGjMr1VSM8LHIcA+ii2Ha4x+6WAuISKpT9I0dxgF/mVQW+I0kSd" }
+}
+</script>
+<link rel="modulepreload" crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.2/dist/transformers.min.js" integrity="sha384-xFDNfwR3J/vPYzGjMr1VSM8LHIcA+ii2Ha4x+6WAuISKpT9I0dxgF/mVQW+I0kSd">
+</head>
+<body>
+<header>
+  <h1>Thaki Skill Discovery</h1>
+  <p class="tag">Local-first semantic tool discovery for any LLM agent — this demo runs entirely in your browser.</p>
+</header>
+<main>
+  <section>
+    <h2>1. Paste your skills or tools</h2>
+    <p class="hint">One per line as <code>name | description</code> (optional <code>| body</code>), or JSON:
+      an array of <code>{name, description}</code>, an MCP <code>tools/list</code> result, or <code>{"id": "description"}</code>.</p>
+    <textarea id="catalogue" spellcheck="false" rows="12">chart-builder | Turn tabular data or a CSV into bar, line or pie charts.
+slack-post | Post a formatted message or file to a Slack channel.
+gmail-triage | Label, archive and summarize unread email in the inbox.
+calendar-schedule | Find a free slot and create a meeting invite.
+pdf-extract | Pull text and tables out of a PDF document.
+image-resize | Resize, crop or convert images between PNG, JPEG and WebP.
+git-commit | Stage changed files and write a conventional commit message.
+k8s-logs | Fetch and tail pod logs from a cluster namespace.
+sql-query | Run a read-only SQL query against a Postgres database.
+translate-doc | Translate a document between Korean and English.
+weather | Current weather and forecast for a city.
+stock-quote | Latest price and daily change for a ticker symbol.
+video-compress | Reduce an MP4 file size while keeping it watchable.
+speech-to-text | Transcribe an audio recording into text.
+s3-upload | Upload a local file to an object storage bucket.</textarea>
+    <button id="index" disabled>Index skills</button> <span id="status" role="status">Loading model…</span>
+  </section>
+  <section>
+    <h2>2. Ask for something</h2>
+    <form id="qform" autocomplete="off">
+      <input id="q" placeholder="e.g. shrink this mp4 so I can email it" disabled>
+      <label>top <select id="k"><option>3</option><option selected>5</option><option>10</option></select></label>
+      <button id="go" disabled>Search</button>
+    </form>
+    <ol id="hits"></ol>
+    <p id="timing" class="hint"></p>
+  </section>
+  <section class="fine">
+    <p><strong>Model:</strong> <code>ThakiCloud/SKILLRET-Edge-22M</code> @ <code>14dcfa6e</code> (fp32 ONNX, ~90 MB, downloaded once from
+      Hugging Face and cached by your browser). English only. Specialised for skill/tool retrieval — not a general-purpose
+      embedder. Dense cosine ranking only (the Python <code>SkillIndex</code> default adds BM25 fusion).</p>
+    <p><strong>Privacy:</strong> your skills and queries are processed on this device and are not sent anywhere. Check the
+      Network tab: after the model files, no request carries your text.</p>
+  </section>
+</main>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>

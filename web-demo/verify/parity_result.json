@@ -1,0 +1,436 @@
+{
+ "reference": "thaki_memory.SkillIndex('skillret-edge-22m', mode='dense') — onnxruntime + tokenizers, 256 tokens",
+ "candidate": "ecosystem/demo/skill-discovery-web/skill_discovery_core.mjs in node (Transformers.js 4.3.2, v22.22.3)",
+ "model": "ThakiCloud/SKILLRET-Edge-22M",
+ "revision": "14dcfa6e09b47c474f21708c716b7c763393d115",
+ "model_files_sha256": {
+  "onnx/model.onnx": "54f1e4ccfc4c19ba548d6cc813f4797d6da3d0f127b56d5652219009b124cb61",
+  "tokenizer.json": "851ca67100d372ca3ae031a6abd168f53489eebfd7d89523f35c5c9b4d372c3c"
+ },
+ "n_skills": 26,
+ "n_queries": 16,
+ "doc_token_lengths_untruncated": [
+  22,
+  18,
+  24,
+  17,
+  17,
+  24,
+  18,
+  21,
+  21,
+  14,
+  15,
+  17,
+  18,
+  20,
+  26,
+  16,
+  17,
+  21,
+  18,
+  16,
+  19,
+  12,
+  20,
+  20,
+  828,
+  142
+ ],
+ "query_token_lengths_untruncated": [
+  13,
+  10,
+  12,
+  14,
+  11,
+  12,
+  9,
+  12,
+  12,
+  7,
+  8,
+  9,
+  8,
+  11,
+  8,
+  571
+ ],
+ "doc_text_template_equal": true,
+ "contract_256": {
+  "max_length": 256,
+  "doc_cos_min": 0.9999998807907104,
+  "query_cos_min": 0.9999999403953552,
+  "doc_cos_min_index": 4,
+  "query_cos_min_index": 2,
+  "top5_order_equal": "16/16",
+  "max_score_diff": 3.4347010990920523e-07,
+  "top1_gold_hits_js": 14,
+  "rows": [
+   {
+    "query_chars": 44,
+    "gold": "chart-builder",
+    "py_top5": [
+     "chart-builder",
+     "stock-quote",
+     "diagram-draw",
+     "web-search",
+     "csv-clean"
+    ],
+    "js_top5": [
+     "chart-builder",
+     "stock-quote",
+     "diagram-draw",
+     "web-search",
+     "csv-clean"
+    ],
+    "order_equal": true,
+    "max_score_diff": 2.106643633426053e-07,
+    "py_top1_score": 0.6039287447929382,
+    "js_top1_score": 0.6039285570379943
+   },
+   {
+    "query_chars": 42,
+    "gold": "slack-post",
+    "py_top5": [
+     "slack-post",
+     "web-search",
+     "stock-quote",
+     "weather",
+     "incident-summary"
+    ],
+    "js_top5": [
+     "slack-post",
+     "web-search",
+     "stock-quote",
+     "weather",
+     "incident-summary"
+    ],
+    "order_equal": true,
+    "max_score_diff": 1.3691124600700988e-07,
+    "py_top1_score": 0.4770278036594391,
+    "js_top1_score": 0.47702785595348185
+   },
+   {
+    "query_chars": 42,
+    "gold": "gmail-triage",
+    "py_top5": [
+     "gmail-triage",
+     "csv-clean",
+     "slack-post",
+     "stock-quote",
+     "web-search"
+    ],
+    "js_top5": [
+     "gmail-triage",
+     "csv-clean",
+     "slack-post",
+     "stock-quote",
+     "web-search"
+    ],
+    "order_equal": true,
+    "max_score_diff": 1.4582603929946814e-07,
+    "py_top1_score": 0.466947078704834,
+    "js_top1_score": 0.4669472245308733
+   },
+   {
+    "query_chars": 54,
+    "gold": "calendar-schedule",
+    "py_top5": [
+     "calendar-schedule",
+     "stock-quote",
+     "weather",
+     "web-search",
+     "incident-summary"
+    ],
+    "js_top5": [
+     "calendar-schedule",
+     "stock-quote",
+     "weather",
+     "web-search",
+     "incident-summary"
+    ],
+    "order_equal": true,
+    "max_score_diff": 1.8453799599527088e-07,
+    "py_top1_score": 0.3607809245586395,
+    "js_top1_score": 0.3607808069609049
+   },
+   {
+    "query_chars": 44,
+    "gold": "pdf-extract",
+    "py_top5": [
+     "pdf-extract",
+     "web-search",
+     "stock-quote",
+     "invoice-create",
+     "translate-doc"
+    ],
+    "js_top5": [
+     "pdf-extract",
+     "web-search",
+     "stock-quote",
+     "invoice-create",
+     "translate-doc"
+    ],
+    "order_equal": true,
+    "max_score_diff": 2.148635243059971e-07,
+    "py_top1_score": 0.55552077293396,
+    "js_top1_score": 0.5555209877974843
+   },
+   {
+    "query_chars": 43,
+    "gold": "image-resize",
+    "py_top5": [
+     "image-resize",
+     "video-compress",
+     "web-search",
+     "stock-quote",
+     "csv-clean"
+    ],
+    "js_top5": [
+     "image-resize",
+     "video-compress",
+     "web-search",
+     "stock-quote",
+     "csv-clean"
+    ],
+    "order_equal": true,
+    "max_score_diff": 2.3205433741235737e-07,
+    "py_top1_score": 0.559233546257019,
+    "js_top1_score": 0.5592334489858697
+   },
+   {
+    "query_chars": 37,
+    "gold": "git-commit",
+    "py_top5": [
+     "git-commit",
+     "stock-quote",
+     "web-search",
+     "slack-post",
+     "speech-to-text"
+    ],
+    "js_top5": [
+     "git-commit",
+     "stock-quote",
+     "web-search",
+     "slack-post",
+     "speech-to-text"
+    ],
+    "order_equal": true,
+    "max_score_diff": 2.436513676373764e-07,
+    "py_top1_score": 0.5296497344970703,
+    "js_top1_score": 0.5296494908457027
+   },
+   {
+    "query_chars": 40,
+    "gold": "k8s-logs",
+    "py_top5": [
+     "k8s-logs",
+     "web-search",
+     "weather",
+     "stock-quote",
+     "video-compress"
+    ],
+    "js_top5": [
+     "k8s-logs",
+     "web-search",
+     "weather",
+     "stock-quote",
+     "video-compress"
+    ],
+    "order_equal": true,
+    "max_score_diff": 1.2380042435644611e-07,
+    "py_top1_score": 0.5835574865341187,
+    "js_top1_score": 0.5835575426258164
+   },
+   {
+    "query_chars": 54,
+    "gold": "sql-query",
+    "py_top5": [
+     "stock-quote",
+     "web-search",
+     "sql-query",
+     "weather",
+     "incident-summary"
+    ],
+    "js_top5": [
+     "stock-quote",
+     "web-search",
+     "sql-query",
+     "weather",
+     "incident-summary"
+    ],
+    "order_equal": true,
+    "max_score_diff": 1.7600652107985226e-07,
+    "py_top1_score": 0.48830747604370117,
+    "js_top1_score": 0.4883073460820545
+   },
+   {
+    "query_chars": 35,
+    "gold": "translate-doc",
+    "py_top5": [
+     "translate-doc",
+     "stock-quote",
+     "speech-to-text",
+     "web-search",
+     "weather"
+    ],
+    "js_top5": [
+     "translate-doc",
+     "stock-quote",
+     "speech-to-text",
+     "web-search",
+     "weather"
+    ],
+    "order_equal": true,
+    "max_score_diff": 1.8655670647182987e-07,
+    "py_top1_score": 0.6641002893447876,
+    "js_top1_score": 0.6641002834745402
+   },
+   {
+    "query_chars": 30,
+    "gold": "weather",
+    "py_top5": [
+     "weather",
+     "stock-quote",
+     "translate-doc",
+     "web-search",
+     "video-compress"
+    ],
+    "js_top5": [
+     "weather",
+     "stock-quote",
+     "translate-doc",
+     "web-search",
+     "video-compress"
+    ],
+    "order_equal": true,
+    "max_score_diff": 2.5651852841868106e-07,
+    "py_top1_score": 0.631016731262207,
+    "js_top1_score": 0.6310165475913525
+   },
+   {
+    "query_chars": 23,
+    "gold": "stock-quote",
+    "py_top5": [
+     "stock-quote",
+     "web-search",
+     "weather",
+     "video-compress",
+     "chart-builder"
+    ],
+    "js_top5": [
+     "stock-quote",
+     "web-search",
+     "weather",
+     "video-compress",
+     "chart-builder"
+    ],
+    "order_equal": true,
+    "max_score_diff": 2.549822755160136e-07,
+    "py_top1_score": 0.5872246026992798,
+    "js_top1_score": 0.587224487560465
+   },
+   {
+    "query_chars": 36,
+    "gold": "unit-test-gen",
+    "py_top5": [
+     "unit-test-gen",
+     "web-search",
+     "stock-quote",
+     "password-gen",
+     "sql-query"
+    ],
+    "js_top5": [
+     "unit-test-gen",
+     "web-search",
+     "stock-quote",
+     "password-gen",
+     "sql-query"
+    ],
+    "order_equal": true,
+    "max_score_diff": 1.536955007153118e-07,
+    "py_top1_score": 0.5907357931137085,
+    "js_top1_score": 0.590735759101189
+   },
+   {
+    "query_chars": 33,
+    "gold": "video-compress",
+    "py_top5": [
+     "video-compress",
+     "image-resize",
+     "stock-quote",
+     "slack-post",
+     "csv-clean"
+    ],
+    "js_top5": [
+     "video-compress",
+     "image-resize",
+     "stock-quote",
+     "slack-post",
+     "csv-clean"
+    ],
+    "order_equal": true,
+    "max_score_diff": 3.4347010990920523e-07,
+    "py_top1_score": 0.6303274631500244,
+    "js_top1_score": 0.6303271196799145
+   },
+   {
+    "query_chars": 25,
+    "gold": "speech-to-text",
+    "py_top5": [
+     "speech-to-text",
+     "meeting-notes",
+     "stock-quote",
+     "translate-doc",
+     "web-search"
+    ],
+    "js_top5": [
+     "speech-to-text",
+     "meeting-notes",
+     "stock-quote",
+     "translate-doc",
+     "web-search"
+    ],
+    "order_equal": true,
+    "max_score_diff": 1.0712184256300716e-07,
+    "py_top1_score": 0.6616471409797668,
+    "js_top1_score": 0.6616472413995428
+   },
+   {
+    "query_chars": 2867,
+    "gold": "incident-summary",
+    "py_top5": [
+     "k8s-logs",
+     "incident-summary",
+     "retry-wrapper",
+     "calendar-schedule",
+     "invoice-create"
+    ],
+    "js_top5": [
+     "k8s-logs",
+     "incident-summary",
+     "retry-wrapper",
+     "calendar-schedule",
+     "invoice-create"
+    ],
+    "order_equal": true,
+    "max_score_diff": 1.3542099963625986e-07,
+    "py_top1_score": 0.3492355942726135,
+    "js_top1_score": 0.34923552168993155
+   }
+  ]
+ },
+ "host": "macOS-26.3-arm64-arm-64bit python 3.12.8",
+ "pass": true,
+ "negative_control_512": {
+  "max_length": 512,
+  "doc_cos_min": 0.9766724109649658,
+  "query_cos_min": 0.9832204580307007,
+  "doc_cos_min_index": 24,
+  "query_cos_min_index": 15,
+  "top5_order_equal": "14/16",
+  "max_score_diff": 0.0317235391593339,
+  "top1_gold_hits_js": 14
+ },
+ "negative_control_detected": true
+}

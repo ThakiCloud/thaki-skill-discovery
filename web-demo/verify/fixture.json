@@ -1,0 +1,227 @@
+{
+ "note": "Hand-written for this repo (ecosystem/common/skill_corpus.py + 2 long synthetic entries); no dataset content. Long entries exercise 256-token truncation and body[:512] code-point slicing (emoji).",
+ "skills": [
+  {
+   "id": "chart-builder",
+   "name": "Chart Builder",
+   "description": "turn tabular data or a CSV into bar, line or pie charts.",
+   "body": ""
+  },
+  {
+   "id": "slack-post",
+   "name": "Slack Poster",
+   "description": "post a formatted message or file to a Slack channel.",
+   "body": ""
+  },
+  {
+   "id": "gmail-triage",
+   "name": "Gmail Triage",
+   "description": "label, archive and summarize unread email in the inbox.",
+   "body": ""
+  },
+  {
+   "id": "calendar-schedule",
+   "name": "Calendar Scheduler",
+   "description": "find a free slot and create a meeting invite.",
+   "body": ""
+  },
+  {
+   "id": "pdf-extract",
+   "name": "PDF Extractor",
+   "description": "pull text and tables out of a PDF document.",
+   "body": ""
+  },
+  {
+   "id": "image-resize",
+   "name": "Image Resizer",
+   "description": "resize, crop or convert images between PNG, JPEG and WebP.",
+   "body": ""
+  },
+  {
+   "id": "git-commit",
+   "name": "Git Committer",
+   "description": "stage changed files and write a conventional commit message.",
+   "body": ""
+  },
+  {
+   "id": "k8s-logs",
+   "name": "Kubernetes Log Reader",
+   "description": "fetch and tail pod logs from a cluster namespace.",
+   "body": ""
+  },
+  {
+   "id": "sql-query",
+   "name": "SQL Query Runner",
+   "description": "run a read-only SQL query against a Postgres database.",
+   "body": ""
+  },
+  {
+   "id": "translate-doc",
+   "name": "Document Translator",
+   "description": "translate a document between Korean and English.",
+   "body": ""
+  },
+  {
+   "id": "weather",
+   "name": "Weather Lookup",
+   "description": "current weather and forecast for a city.",
+   "body": ""
+  },
+  {
+   "id": "stock-quote",
+   "name": "Stock Quote",
+   "description": "latest price and daily change for a ticker symbol.",
+   "body": ""
+  },
+  {
+   "id": "unit-test-gen",
+   "name": "Unit Test Generator",
+   "description": "write pytest unit tests for a Python function.",
+   "body": ""
+  },
+  {
+   "id": "docker-build",
+   "name": "Docker Builder",
+   "description": "build and tag a container image from a Dockerfile.",
+   "body": ""
+  },
+  {
+   "id": "csv-clean",
+   "name": "CSV Cleaner",
+   "description": "deduplicate rows, fix encodings and normalize column names in a CSV.",
+   "body": ""
+  },
+  {
+   "id": "meeting-notes",
+   "name": "Meeting Notes",
+   "description": "turn a transcript into a summary with action items.",
+   "body": ""
+  },
+  {
+   "id": "web-search",
+   "name": "Web Search",
+   "description": "search the web and return the top results with links.",
+   "body": ""
+  },
+  {
+   "id": "invoice-create",
+   "name": "Invoice Creator",
+   "description": "generate a PDF invoice from line items and a customer.",
+   "body": ""
+  },
+  {
+   "id": "video-compress",
+   "name": "Video Compressor",
+   "description": "reduce an MP4 file size while keeping it watchable.",
+   "body": ""
+  },
+  {
+   "id": "speech-to-text",
+   "name": "Speech to Text",
+   "description": "transcribe an audio recording into text.",
+   "body": ""
+  },
+  {
+   "id": "diagram-draw",
+   "name": "Diagram Drawer",
+   "description": "render a flowchart or sequence diagram from a text description.",
+   "body": ""
+  },
+  {
+   "id": "password-gen",
+   "name": "Password Generator",
+   "description": "create a strong random password.",
+   "body": ""
+  },
+  {
+   "id": "jira-ticket",
+   "name": "Ticket Creator",
+   "description": "open an issue in the tracker with title, assignee and priority.",
+   "body": ""
+  },
+  {
+   "id": "s3-upload",
+   "name": "S3 Uploader",
+   "description": "upload a local file to an object storage bucket.",
+   "body": ""
+  },
+  {
+   "id": "incident-summary",
+   "name": "Incident Summarizer",
+   "description": "Incident Summarizer — reads an on-call incident timeline and writes a post-mortem. Step 1: collect alerts, deploy events, error-rate graphs and chat messages from the incident window, then order them by time and note who acted. Step 2: collect alerts, deploy events, error-rate graphs and chat messages from the incident window, then order them by time and note who acted. Step 3: collect alerts, deploy events, error-rate graphs and chat messages from the incident window, then order them by time and note who acted. Step 4: collect alerts, deploy events, error-rate graphs and chat messages from the incident window, then order them by time and note who acted. Step 5: collect alerts, deploy events, error-rate graphs and chat messages from the incident window, then order them by time and note who acted. Step 6: collect alerts, deploy events, error-rate graphs and chat messages from the incident window, then order them by time and note who acted. Step 7: collect alerts, deploy events, error-rate graphs and chat messages from the incident window, then order them by time and note who acted. Step 8: collect alerts, deploy events, error-rate graphs and chat messages from the incident window, then order them by time and note who acted. Step 9: collect alerts, deploy events, error-rate graphs and chat messages from the incident window, then order them by time and note who acted. Step 10: collect alerts, deploy events, error-rate graphs and chat messages from the incident window, then order them by time and note who acted. Step 11: collect alerts, deploy events, error-rate graphs and chat messages from the incident window, then order them by time and note who acted. Step 12: collect alerts, deploy events, error-rate graphs and chat messages from the incident window, then order them by time and note who acted. Step 13: collect alerts, deploy events, error-rate graphs and chat messages from the incident window, then order them by time and note who acted. Step 14: collect alerts, deploy events, error-rate graphs and chat messages from the incident window, then order them by time and note who acted. Step 15: collect alerts, deploy events, error-rate graphs and chat messages from the incident window, then order them by time and note who acted. Step 16: collect alerts, deploy events, error-rate graphs and chat messages from the incident window, then order them by time and note who acted. Step 17: collect alerts, deploy events, error-rate graphs and chat messages from the incident window, then order them by time and note who acted. Step 18: collect alerts, deploy events, error-rate graphs and chat messages from the incident window, then order them by time and note who acted. Step 19: collect alerts, deploy events, error-rate graphs and chat messages from the incident window, then order them by time and note who acted. Step 20: collect alerts, deploy events, error-rate graphs and chat messages from the incident window, then order them by time and note who acted. Step 21: collect alerts, deploy events, error-rate graphs and chat messages from the incident window, then order them by time and note who acted. Step 22: collect alerts, deploy events, error-rate graphs and chat messages from the incident window, then order them by time and note who acted. Step 23: collect alerts, deploy events, error-rate graphs and chat messages from the incident window, then order them by time and note who acted. Step 24: collect alerts, deploy events, error-rate graphs and chat messages from the incident window, then order them by time and note who acted. Step 25: collect alerts, deploy events, error-rate graphs and chat messages from the incident window, then order them by time and note who acted.",
+   "body": ""
+  },
+  {
+   "id": "retry-wrapper",
+   "name": "Retry Wrapper",
+   "description": "Wrap a flaky HTTP call with exponential backoff and jitter.",
+   "body": "## Usage\nOption 1 🚀 sets the retry budget for flaky network calls and records each attempt. Option 2 🚀 sets the retry budget for flaky network calls and records each attempt. Option 3 🚀 sets the retry budget for flaky network calls and records each attempt. Option 4 🚀 sets the retry budget for flaky network calls and records each attempt. Option 5 🚀 sets the retry budget for flaky network calls and records each attempt. Option 6 🚀 sets the retry budget for flaky network calls and records each attempt. Option 7 🚀 sets the retry budget for flaky network calls and records each attempt. Option 8 🚀 sets the retry budget for flaky network calls and records each attempt. Option 9 🚀 sets the retry budget for flaky network calls and records each attempt. Option 10 🚀 sets the retry budget for flaky network calls and records each attempt. Option 11 🚀 sets the retry budget for flaky network calls and records each attempt. Option 12 🚀 sets the retry budget for flaky network calls and records each attempt. Option 13 🚀 sets the retry budget for flaky network calls and records each attempt. Option 14 🚀 sets the retry budget for flaky network calls and records each attempt. Option 15 🚀 sets the retry budget for flaky network calls and records each attempt. Option 16 🚀 sets the retry budget for flaky network calls and records each attempt. Option 17 🚀 sets the retry budget for flaky network calls and records each attempt. Option 18 🚀 sets the retry budget for flaky network calls and records each attempt. Option 19 🚀 sets the retry budget for flaky network calls and records each attempt. Option 20 🚀 sets the retry budget for flaky network calls and records each attempt. Option 21 🚀 sets the retry budget for flaky network calls and records each attempt. Option 22 🚀 sets the retry budget for flaky network calls and records each attempt. Option 23 🚀 sets the retry budget for flaky network calls and records each attempt. Option 24 🚀 sets the retry budget for flaky network calls and records each attempt. Option 25 🚀 sets the retry budget for flaky network calls and records each attempt. Option 26 🚀 sets the retry budget for flaky network calls and records each attempt. Option 27 🚀 sets the retry budget for flaky network calls and records each attempt. Option 28 🚀 sets the retry budget for flaky network calls and records each attempt. Option 29 🚀 sets the retry budget for flaky network calls and records each attempt."
+  }
+ ],
+ "queries": [
+  {
+   "q": "I need to convert a spreadsheet into a chart",
+   "gold": "chart-builder"
+  },
+  {
+   "q": "send the deploy result to our team channel",
+   "gold": "slack-post"
+  },
+  {
+   "q": "clean up my inbox and tell me what matters",
+   "gold": "gmail-triage"
+  },
+  {
+   "q": "set up a 30 minute call with the design team next week",
+   "gold": "calendar-schedule"
+  },
+  {
+   "q": "get the tables out of this annual report pdf",
+   "gold": "pdf-extract"
+  },
+  {
+   "q": "make this photo smaller and save it as webp",
+   "gold": "image-resize"
+  },
+  {
+   "q": "commit my changes with a good message",
+   "gold": "git-commit"
+  },
+  {
+   "q": "why is my pod crashing, show me its logs",
+   "gold": "k8s-logs"
+  },
+  {
+   "q": "how many orders did we get yesterday from the database",
+   "gold": "sql-query"
+  },
+  {
+   "q": "translate this contract into Korean",
+   "gold": "translate-doc"
+  },
+  {
+   "q": "will it rain in Seoul tomorrow",
+   "gold": "weather"
+  },
+  {
+   "q": "what is NVDA trading at",
+   "gold": "stock-quote"
+  },
+  {
+   "q": "write tests for this python function",
+   "gold": "unit-test-gen"
+  },
+  {
+   "q": "shrink this mp4 so I can email it",
+   "gold": "video-compress"
+  },
+  {
+   "q": "transcribe the voice memo",
+   "gold": "speech-to-text"
+  },
+  {
+   "q": "Last night our payment service went down for forty minutes. At minute 1 the error rate climbed again and someone restarted a pod. At minute 2 the error rate climbed again and someone restarted a pod. At minute 3 the error rate climbed again and someone restarted a pod. At minute 4 the error rate climbed again and someone restarted a pod. At minute 5 the error rate climbed again and someone restarted a pod. At minute 6 the error rate climbed again and someone restarted a pod. At minute 7 the error rate climbed again and someone restarted a pod. At minute 8 the error rate climbed again and someone restarted a pod. At minute 9 the error rate climbed again and someone restarted a pod. At minute 10 the error rate climbed again and someone restarted a pod. At minute 11 the error rate climbed again and someone restarted a pod. At minute 12 the error rate climbed again and someone restarted a pod. At minute 13 the error rate climbed again and someone restarted a pod. At minute 14 the error rate climbed again and someone restarted a pod. At minute 15 the error rate climbed again and someone restarted a pod. At minute 16 the error rate climbed again and someone restarted a pod. At minute 17 the error rate climbed again and someone restarted a pod. At minute 18 the error rate climbed again and someone restarted a pod. At minute 19 the error rate climbed again and someone restarted a pod. At minute 20 the error rate climbed again and someone restarted a pod. At minute 21 the error rate climbed again and someone restarted a pod. At minute 22 the error rate climbed again and someone restarted a pod. At minute 23 the error rate climbed again and someone restarted a pod. At minute 24 the error rate climbed again and someone restarted a pod. At minute 25 the error rate climbed again and someone restarted a pod. At minute 26 the error rate climbed again and someone restarted a pod. At minute 27 the error rate climbed again and someone restarted a pod. At minute 28 the error rate climbed again and someone restarted a pod. At minute 29 the error rate climbed again and someone restarted a pod. At minute 30 the error rate climbed again and someone restarted a pod. At minute 31 the error rate climbed again and someone restarted a pod. At minute 32 the error rate climbed again and someone restarted a pod. At minute 33 the error rate climbed again and someone restarted a pod. At minute 34 the error rate climbed again and someone restarted a pod. At minute 35 the error rate climbed again and someone restarted a pod. At minute 36 the error rate climbed again and someone restarted a pod. At minute 37 the error rate climbed again and someone restarted a pod. At minute 38 the error rate climbed again and someone restarted a pod. At minute 39 the error rate climbed again and someone restarted a pod. Please write up what happened as a post-mortem.",
+   "gold": "incident-summary"
+  }
+ ]
+}

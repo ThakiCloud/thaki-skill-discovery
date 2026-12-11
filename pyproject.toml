@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thaki-memory"
+version = "0.1.0.dev0"
+description = "Thaki Skill Discovery: local-first semantic tool discovery and long-term memory for LLM agents (CPU, ONNX, SQLite)"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+keywords = ["agents", "mcp", "skills", "tool-retrieval", "memory", "embeddings", "onnx"]
+classifiers = [
+  "Development Status :: 2 - Pre-Alpha",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Homepage = "https://github.com/ThakiCloud/thaki-skill-discovery"
+Issues = "https://github.com/ThakiCloud/thaki-skill-discovery/issues"
+
+[project.optional-dependencies]
+# Real embedders / rerankers: ONNX Runtime + HF tokenizers; weights fetched lazily from the HF Hub.
+onnx = ["onnxruntime>=1.17", "tokenizers>=0.15", "huggingface_hub>=0.20"]
+# Optional external vector index (experimental, see README).
+qdrant = ["qdrant-client>=1.9"]
+# stdio MCP server.
+mcp = ["mcp>=1.2"]
+dev = ["pytest>=7", "ruff>=0.5"]
+
+[project.scripts]
+thaki-memory-mcp = "thaki_memory.mcp_server:main"
+thaki-skills = "thaki_memory.skills_cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+thaki_memory = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+extend-exclude = ["web-demo"]
+line-length = 100
+target-version = "py310"
+src = ["src", "tests"]
+
+[tool.ruff.format]
+exclude = ["*.md"]  # README snippets are hand-aligned
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "ANN"]
+ignore = ["ANN401"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["ANN"]

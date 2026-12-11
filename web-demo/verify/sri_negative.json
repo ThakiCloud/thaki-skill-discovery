@@ -1,0 +1,8 @@
+{
+ "status": "Loading model\u2026",
+ "console": [
+  "Failed to find a valid digest in the 'integrity' attribute for resource 'https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.2/dist/transformers.min.js' with computed SHA-384 integrity 'xFDNfwR3J/vPYzGjMr1VSM8LHIcA+ii2Ha4x+6WAuISKpT9"
+ ],
+ "model_host_requests": [],
+ "pass": true
+}

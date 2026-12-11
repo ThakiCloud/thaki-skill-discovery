@@ -1,0 +1,11 @@
+build/
+dist/
+*.db
+*.db-wal
+*.db-shm
+.venv/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.egg-info/
+skills-cache.npz

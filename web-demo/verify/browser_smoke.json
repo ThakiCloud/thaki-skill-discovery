@@ -1,0 +1,190 @@
+{
+ "rows": [
+  {
+   "q": "shrink this mp4 so I can email it",
+   "gold": "video-compress",
+   "top1": "video-compress",
+   "ok": true,
+   "top5": [
+    [
+     "video-compress",
+     0.642
+    ],
+    [
+     "image-resize",
+     0.422
+    ],
+    [
+     "stock-quote",
+     0.404
+    ],
+    [
+     "gmail-triage",
+     0.342
+    ],
+    [
+     "slack-post",
+     0.339
+    ]
+   ],
+   "timing": "query embedded and ranked in 6.0 ms (this device)",
+   "py_top5": [
+    [
+     "video-compress",
+     0.642
+    ],
+    [
+     "image-resize",
+     0.422
+    ],
+    [
+     "stock-quote",
+     0.404
+    ],
+    [
+     "gmail-triage",
+     0.342
+    ],
+    [
+     "slack-post",
+     0.339
+    ]
+   ],
+   "matches_python": true
+  },
+  {
+   "q": "will it rain in Seoul tomorrow",
+   "gold": "weather",
+   "top1": "weather",
+   "ok": true,
+   "top5": [
+    [
+     "weather",
+     0.663
+    ],
+    [
+     "stock-quote",
+     0.449
+    ],
+    [
+     "translate-doc",
+     0.413
+    ],
+    [
+     "speech-to-text",
+     0.275
+    ],
+    [
+     "video-compress",
+     0.274
+    ]
+   ],
+   "timing": "query embedded and ranked in 4.6 ms (this device)",
+   "py_top5": [
+    [
+     "weather",
+     0.663
+    ],
+    [
+     "stock-quote",
+     0.449
+    ],
+    [
+     "translate-doc",
+     0.413
+    ],
+    [
+     "speech-to-text",
+     0.275
+    ],
+    [
+     "video-compress",
+     0.274
+    ]
+   ],
+   "matches_python": true
+  },
+  {
+   "q": "why is my pod crashing, show me its logs",
+   "gold": "k8s-logs",
+   "top1": "k8s-logs",
+   "ok": true,
+   "top5": [
+    [
+     "k8s-logs",
+     0.545
+    ],
+    [
+     "weather",
+     0.4
+    ],
+    [
+     "stock-quote",
+     0.396
+    ],
+    [
+     "video-compress",
+     0.309
+    ],
+    [
+     "speech-to-text",
+     0.277
+    ]
+   ],
+   "timing": "query embedded and ranked in 6.2 ms (this device)",
+   "py_top5": [
+    [
+     "k8s-logs",
+     0.545
+    ],
+    [
+     "weather",
+     0.4
+    ],
+    [
+     "stock-quote",
+     0.396
+    ],
+    [
+     "video-compress",
+     0.309
+    ],
+    [
+     "speech-to-text",
+     0.277
+    ]
+   ],
+   "matches_python": true
+  }
+ ],
+ "status_after_load": "Ready \u2014 15 skills indexed in 186 ms.",
+ "load_sec": 37.5,
+ "browser": "159.0.8154.6",
+ "browser_vs_python_top5": "3/3",
+ "n_requests": 21,
+ "hosts": [
+  "127.0.0.1",
+  "cdn.jsdelivr.net",
+  "huggingface.co",
+  "us.aws.cdn.hf.co"
+ ],
+ "requests_after_index_ready": [],
+ "non_allowed_hosts": [],
+ "requests_containing_user_text": [],
+ "external_get_urls": [
+  "https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.2/dist/transformers.min.js",
+  "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.0-dev.20260914-8d85527a0/dist/ort-wasm-simd-threaded.asyncify.mjs",
+  "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.0-dev.20260914-8d85527a0/dist/ort-wasm-simd-threaded.asyncify.wasm",
+  "https://huggingface.co/ThakiCloud/SKILLRET-Edge-22M/resolve/14dcfa6e09b47c474f21708c716b7c763393d115/config.json",
+  "https://huggingface.co/ThakiCloud/SKILLRET-Edge-22M/resolve/14dcfa6e09b47c474f21708c716b7c763393d115/onnx/model.onnx",
+  "https://huggingface.co/ThakiCloud/SKILLRET-Edge-22M/resolve/14dcfa6e09b47c474f21708c716b7c763393d115/tokenizer.json",
+  "https://huggingface.co/ThakiCloud/SKILLRET-Edge-22M/resolve/14dcfa6e09b47c474f21708c716b7c763393d115/tokenizer_config.json",
+  "https://huggingface.co/ThakiCloud/SKILLRET-Edge-22M/resolve/main/tokenizer_config.json",
+  "https://huggingface.co/api/resolve-cache/models/ThakiCloud/SKILLRET-Edge-22M/14dcfa6e09b47c474f21708c716b7c763393d115/config.json",
+  "https://huggingface.co/api/resolve-cache/models/ThakiCloud/SKILLRET-Edge-22M/14dcfa6e09b47c474f21708c716b7c763393d115/tokenizer.json",
+  "https://huggingface.co/api/resolve-cache/models/ThakiCloud/SKILLRET-Edge-22M/14dcfa6e09b47c474f21708c716b7c763393d115/tokenizer_config.json",
+  "https://us.aws.cdn.hf.co/xet-bridge-us/6aa3828ad1f1ca127fab25c2/b763a9bb2f63d7c81bf49f756a5961bd28e87935346dbf0b50a310831b63a4c4"
+ ],
+ "console_errors": [],
+ "pass": true
+}

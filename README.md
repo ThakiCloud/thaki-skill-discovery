@@ -8,6 +8,8 @@ API key. The same package also ships a small local long-term memory store (`Memo
 Python package: `thaki-memory` (CLI `thaki-skills`, `thaki-memory-mcp`).
 Status: **developer preview (0.1.0.dev0)**. Not published to PyPI yet: install from a checkout.
 
+**Try it in your browser (no install):** https://huggingface.co/spaces/ThakiCloud/skill-discovery-demo — the 22M model runs locally in the page.
+
 ## Quick start
 
 Every command in this section was run as written (macOS, Python 3.12, clean virtualenv,

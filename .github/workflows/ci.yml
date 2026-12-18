@@ -44,3 +44,14 @@ jobs:
           key: hf-${{ hashFiles('src/thaki_memory/registry.py') }}
       - run: pip install ".[dev,onnx,mcp]"
       - run: pytest -ra
+
+  # tokenizers 1.0 replaced the in-place Tokenizer API with a builder + compile(); keep testing the old API too.
+  tokenizers-legacy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install ".[dev,onnx]" "tokenizers<1"
+      - run: pytest -ra tests/test_tokenizer_compat.py

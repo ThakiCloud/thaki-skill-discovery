@@ -104,6 +104,26 @@ def _providers(device: str) -> list[str]:
     return [wanted, "CPUExecutionProvider"]
 
 
+def _configure_tokenizer(tok: Any, *, max_length: int) -> Any:
+    """Apply truncation and padding to a HF ``tokenizers`` object; return the encoder to use.
+
+    ``tokenizers`` < 1.0 configures the ``Tokenizer`` in place (``enable_truncation`` and
+    ``enable_padding``) and encodes with it. From 1.0 the ``Tokenizer`` is a builder: set
+    ``truncation``/``padding`` and call ``compile()``. Both paths return an object whose
+    ``encode_batch`` takes single texts or (query, document) pairs and yields ``.ids``,
+    ``.attention_mask`` and ``.type_ids``.
+    """
+    if hasattr(tok, "enable_truncation"):
+        tok.enable_truncation(max_length=max_length)
+        tok.enable_padding()
+        return tok
+    from tokenizers import Padding, Truncation
+
+    tok.truncation = Truncation(max_length=max_length)
+    tok.padding = Padding()
+    return tok.compile()
+
+
 class _OnnxModel:
     """Lazy holder for (tokenizer, session). Thread-safe first load."""
 
@@ -145,9 +165,10 @@ class _OnnxModel:
                     from tokenizers import Tokenizer
                 except ImportError as e:  # pragma: no cover - depends on extras
                     raise ImportError("pip install 'thaki-memory[onnx]' to use ONNX models") from e
-                tok = Tokenizer.from_file(self._fetch("tokenizer.json"))
-                tok.enable_truncation(max_length=self.spec.max_length)
-                tok.enable_padding()
+                tok = _configure_tokenizer(
+                    Tokenizer.from_file(self._fetch("tokenizer.json")),
+                    max_length=self.spec.max_length,
+                )
                 opts = ort.SessionOptions()
                 if self.threads:
                     opts.intra_op_num_threads = self.threads

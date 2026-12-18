@@ -1,10 +1,26 @@
 name: publish
-# PyPI Trusted Publishing (OIDC): no token is stored in this repository.
+# Builds the wheel + sdist and attaches them to the GitHub Release.
+#
+# Uploading to PyPI is a separate, opt-in job. It runs only when
+#   - the workflow is started by hand (workflow_dispatch) with "pypi" = true, or
+#   - the repository variable PYPI_PUBLISH is set to "true" (then also on release).
+# It uses PyPI Trusted Publishing (OIDC): no token is stored in this repository.
 # One-time setup by the project owner on PyPI: add a (pending) trusted publisher for project "thaki-memory",
 # owner "ThakiCloud", repository "thaki-skill-discovery", workflow "publish.yml", environment "pypi".
+# Until that exists, leave PYPI_PUBLISH unset so a release never produces a failed run.
 on:
   release:
     types: [published]
+  workflow_dispatch:
+    inputs:
+      pypi:
+        description: "Upload the built distributions to PyPI (needs the trusted publisher)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -16,11 +32,41 @@ jobs:
       - run: python -m pip install build twine
       - run: python -m build
       - run: python -m twine check dist/*
+      - name: Install the wheel and run the CLI (hashing embedder, no download)
+        run: |
+          python -m venv /tmp/wheelcheck
+          /tmp/wheelcheck/bin/pip install dist/*.whl
+          mkdir -p /tmp/skills/pdf-merger
+          printf -- '---\nname: pdf-merger\ndescription: Combine several PDF files into one document\n---\n' \
+            > /tmp/skills/pdf-merger/SKILL.md
+          /tmp/wheelcheck/bin/thaki-skills --embedder hashing search /tmp/skills "merge pdf files" -k 1
       - uses: actions/upload-artifact@v4
         with:
           name: dist
           path: dist/
-  publish:
+
+  release-assets:
+    if: github.event_name == 'release'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist/
+      - run: (cd dist && sha256sum * > SHA256SUMS)
+      - name: Attach distributions to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: gh release upload "$TAG" dist/* --clobber --repo "$GITHUB_REPOSITORY"
+
+  pypi:
+    if: >-
+      (github.event_name == 'workflow_dispatch' && inputs.pypi) ||
+      (github.event_name == 'release' && vars.PYPI_PUBLISH == 'true')
     needs: build
     runs-on: ubuntu-latest
     environment: pypi

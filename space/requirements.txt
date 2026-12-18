@@ -1,0 +1,1 @@
+thaki-memory[onnx] @ git+https://github.com/ThakiCloud/thaki-skill-discovery@v0.1.1

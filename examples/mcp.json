@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "thaki-skills": {
+      "command": "/absolute/path/to/.venv/bin/thaki-skills",
+      "args": ["serve", "/absolute/path/to/skills"],
+      "env": { "HF_HUB_OFFLINE": "1" }
+    }
+  }
+}

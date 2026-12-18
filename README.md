@@ -6,9 +6,20 @@ loading hundreds of tool descriptions into the agent's context. Runs on a CPU, n
 API key. The same package also ships a small local long-term memory store (`Memory`).
 
 Python package: `thaki-memory` (CLI `thaki-skills`, `thaki-memory-mcp`).
-Status: **developer preview (0.1.0.dev0)**. Not published to PyPI yet: install from a checkout.
+Status: **developer preview (0.1.1)**. Not on PyPI yet: install from the GitHub tag (wheel and sdist are
+also attached to the [GitHub Release](https://github.com/ThakiCloud/thaki-skill-discovery/releases/tag/v0.1.1)):
 
-**Try it in your browser (no install):** https://huggingface.co/spaces/ThakiCloud/skill-discovery-demo — the 22M model runs locally in the page.
+```bash
+pip install "thaki-memory[onnx,mcp] @ git+https://github.com/ThakiCloud/thaki-skill-discovery@v0.1.1"
+```
+
+**Try it without installing:**
+- https://huggingface.co/spaces/ThakiCloud/skill-discovery-demo — static page, the 22M model runs in your browser.
+- https://huggingface.co/spaces/ThakiCloud/thaki-skill-discovery — Gradio app running this package (v0.1.1) on a
+  CPU; search a fixed set of made-up sample skills or paste your own list (not stored).
+
+**Use it from Claude Code or another MCP client:** [docs/integrations.md](docs/integrations.md).
+How it works and what was measured: [docs/technical-note.md](docs/technical-note.md).
 
 ## Quick start
 

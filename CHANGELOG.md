@@ -7,7 +7,7 @@
   separate opt-in job (`workflow_dispatch` input or the `PYPI_PUBLISH` repository variable).
 - Docs: `docs/integrations.md` (Claude Code / MCP clients, `.mcp.json`), `docs/technical-note.md` (design and
   measured results), `examples/mcp_client_check.py`, `examples/mcp.json`.
-- Hugging Face Space source in `space/` (Gradio, CPU).
+- Gradio demo app in `space/` (CPU, runs locally; not hosted yet).
 
 ## 0.1.0.dev0
 

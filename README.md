@@ -13,10 +13,10 @@ also attached to the [GitHub Release](https://github.com/ThakiCloud/thaki-skill-
 pip install "thaki-memory[onnx,mcp] @ git+https://github.com/ThakiCloud/thaki-skill-discovery@v0.1.1"
 ```
 
-**Try it without installing:**
-- https://huggingface.co/spaces/ThakiCloud/skill-discovery-demo — static page, the 22M model runs in your browser.
-- https://huggingface.co/spaces/ThakiCloud/thaki-skill-discovery — Gradio app running this package (v0.1.1) on a
-  CPU; search a fixed set of made-up sample skills or paste your own list (not stored).
+**Try it without installing:** https://huggingface.co/spaces/ThakiCloud/skill-discovery-demo — static page, the
+22M model runs in your browser and your text is not sent anywhere.
+A Gradio version that runs this Python package on a CPU is in [`space/`](space/) (run it locally:
+`pip install gradio -r space/requirements.txt && python space/app.py`); it is not hosted yet.
 
 **Use it from Claude Code or another MCP client:** [docs/integrations.md](docs/integrations.md).
 How it works and what was measured: [docs/technical-note.md](docs/technical-note.md).

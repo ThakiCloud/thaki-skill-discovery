@@ -133,7 +133,7 @@ def search(query: str, k: float, mode: str, custom: str) -> tuple[list[list[obje
     note = (
         f"Searched {source}. Mode `{mode}`. Query time {1000 * (t2 - t1):.1f} ms"
         + (f", indexing {1000 * (t1 - t0):.0f} ms" if pairs else "")
-        + " on this Space's shared CPU (one run, not a benchmark)."
+        + " on this machine's CPU (one run, not a benchmark)."
     )
     return rows, note
 
